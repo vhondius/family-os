@@ -57,7 +57,7 @@
 [data-style="lanes"] {
 	--style-font-display: "Archivo Variable", var(--font-family);
 	--style-font-serif: var(--font-family);
-	--ramp-clock: 5.75rem;
+	--ramp-clock: 5.5rem;
 	--ramp-countdown: 5.25rem;
 	--ramp-big: 3.5rem;
 	--ramp-hero: 2.25rem;
@@ -83,12 +83,12 @@
 }
 
 /* Wall: one face (Figtree in every slot) at a large scale; the sizes of
-   the wall at 1440 (a 150 px clock, a 96 px temperature, a 52 px number in the countdown ring,
+   the wall at 1440 (an 88 px clock, a 96 px temperature, a 52 px number in the countdown ring,
    a 44 px hero title). The composition sets smaller values for the 1024 band and the phone. */
 [data-style="wall"] {
 	--style-font-display: var(--font-family);
 	--style-font-serif: var(--font-family);
-	--ramp-clock: 9.375rem;
+	--ramp-clock: 5.5rem;
 	--ramp-countdown: 6rem;
 	--ramp-big: 6rem;
 	--ramp-hero: 2.75rem;

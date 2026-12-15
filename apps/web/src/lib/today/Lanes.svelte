@@ -1066,11 +1066,10 @@
 		}
 	}
 
-	/* From 1280 px: the sizes of the design (a 92 px clock, an 84 px countdown, a 36 px title). */
+	/* From 1280 px: the sizes of the design (an 84 px countdown, a 36 px title; the clock is the style's). */
 	@media (min-width: 1280px) {
 		@container today (min-width: 59.5rem) {
 			.ln {
-				--ramp-clock: 5.75rem;
 				--ramp-countdown: 5.25rem;
 				--ramp-hero: 2.25rem;
 				--ramp-big: 3.5rem;
