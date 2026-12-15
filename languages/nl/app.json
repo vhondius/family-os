@@ -1446,7 +1446,7 @@
 	"words_weekday_6": "zaterdag",
 	"words_weekday_7": "zondag",
 	"words_before_time": "om",
-	"words_after_hour": "uur",
+	"words_after_hour": "uur, ’s ochtends, ’s middags, ’s avonds, ’s namiddags",
 	"words_weekday_short_1": "ma",
 	"words_weekday_short_2": "di",
 	"words_weekday_short_3": "wo",
