@@ -275,7 +275,11 @@
 								{@render dayHead(date, isToday)}
 							</button>
 						{:else}
-							<div class="flex min-w-0 items-center {tiny ? 'flex-col gap-0' : 'gap-2 @max-[7rem]:flex-col @max-[7rem]:items-start @max-[7rem]:gap-0'}">
+							<div
+								class="flex min-w-0 items-center {tiny
+									? 'flex-col gap-0'
+									: 'gap-2 @max-[7rem]:flex-col @max-[7rem]:items-start @max-[7rem]:gap-0'}"
+							>
 								{@render dayHead(date, isToday)}
 							</div>
 						{/if}
