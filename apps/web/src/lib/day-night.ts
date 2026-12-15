@@ -7,6 +7,8 @@ export const MODES: readonly Mode[] = ['system', 'day', 'night', 'time'];
 
 /** The choice kept in this browser, if it is one of the modes (the system is never stored). */
 export function parseMode(value: string | null): Mode | null {
+	// Fork only: this fork's earlier "By the clock" stored `clock`; it is the same as `time`.
+	if (value === 'clock') return 'time';
 	return value === 'day' || value === 'night' || value === 'time' ? value : null;
 }
 

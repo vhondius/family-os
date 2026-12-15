@@ -29,6 +29,8 @@ describe('isNight', () => {
 describe('modes', () => {
 	it('stores only the explicit choices', () => {
 		expect(parseMode('time')).toBe('time');
+		// Fork only: this fork's earlier "By the clock" choice.
+		expect(parseMode('clock')).toBe('time');
 		expect(parseMode('night')).toBe('night');
 		expect(parseMode('system')).toBeNull();
 		expect(parseMode(null)).toBeNull();
