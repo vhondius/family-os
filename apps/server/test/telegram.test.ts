@@ -222,7 +222,12 @@ async function addKid() {
 	return created.body.output.id as string;
 }
 
-const event = (title: string) => ({ title, allDay: true, date: '2026-12-24' });
+// A week ahead, so the draft never expires before it is decided (a fixed date did, once it passed).
+const event = (title: string) => ({
+	title,
+	allDay: true,
+	date: addDays(todayIn('UTC', Date.now()), 7),
+});
 const aiActor = { kind: 'ai' as const, mode: 'share' as const, source: 'inbox' };
 
 describe('Telegram settings and linking', () => {
