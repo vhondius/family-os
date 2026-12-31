@@ -23,11 +23,11 @@
 		"@modelcontextprotocol/hono": "2.0.2",
 		"@modelcontextprotocol/server": "2.3.1",
 		"better-sqlite3": "13.0.3",
-		"hono": "4.13.16",
+		"hono": "4.13.28",
 		"kysely": "catalog:",
 		"punycode": "2.3.1",
-		"tar": "8.1.2",
-		"ws": "8.23.1",
+		"tar": "8.2.3",
+		"ws": "8.23.4",
 		"zod": "catalog:"
 	},
 	"devDependencies": {
